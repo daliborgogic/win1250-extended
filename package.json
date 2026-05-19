@@ -2,6 +2,8 @@
   "name": "win1250_extended",
   "version": "1.0.0",
   "description": "Windows-1250 legacy decoder",
+  "license": "MIT",
+  "author": "daliborgogic",
   "main": "src/index.ts",
   "type": "module",
   "scripts": {
